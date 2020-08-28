@@ -8,7 +8,7 @@ b. Description
 
 The main objective of the first ICP was to setup a Github/repository for ICP1. After all of that was done three or more analysis were performed on the dateset provided by the instructor. Co-lab was used to performed the analysis using python pandas. 
 
-c. Screenshots (if the images are not visiable see the images folder.)
+c. Screenshots (if the images are not visible see the images folder.)
 
 ![repository_created1](https://user-images.githubusercontent.com/38930333/91608396-1ac9da80-e93b-11ea-8d71-f3659b776bf8.PNG)
 ![sc1 1](https://user-images.githubusercontent.com/38930333/91608406-21585200-e93b-11ea-880f-fb6ece85f8e9.PNG)
@@ -22,9 +22,20 @@ c. Screenshots (if the images are not visiable see the images folder.)
 
 d. Important code snippets
 
+"General code used to upload dataset which is a resuable code ": {
+  "prefix": "",
+  "body": [
+    "import seaborn as sns",
+    "import pandas as pd",
+    "path = '/content/Data.csv'",
+    "df = pd.read_csv(path)"
+  ],
+  "description": "General code used to upload dateset which is a reusable code "
+}
+
 e. learning from the lesson
 
-Figured out how to create a repository which I didn't know how to do before and uploading screenshots. Also get familiar with google colab. 
+Figured out how to create a repository which I didn't know how to do before and uploading screenshots. Also get familiar with google colab and what code snippets are and how to write them.  
 
 f. issues with the lesson
 
