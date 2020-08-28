@@ -1,5 +1,5 @@
 Welcome to the ICP1 wiki!
-
+Video link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=91776491-9b9a-428e-adb7-ac250174428b
 a. Title
 
 First ICP1: Introduction 
