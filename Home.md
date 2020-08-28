@@ -6,7 +6,7 @@ First ICP1: Introduction
 
 b. Description
 
-The main objective of the first ICP was to setup a Github/repository for ICP1. After all of that was done three or more analysis were performed on the dateset provided by the instructor. Co-lab was used to performed the analysis using python pandas. 
+The main objective of the first ICP was to setup a Github/repository for ICP1. After all of that was done three or more analysis were perform on the dateset provided by the instructor. Co-lab was used to performed the analysis using python pandas. 
 
 c. Screenshots (if the images are not visible see the images folder.)
 
